@@ -3,6 +3,8 @@
 # Configuration des informations d'identification
 Avant d'instancier un NimbaSMS, assurez-vous de disposer des informations d'identification requises. Obtenez ces informations d'identification (Basic Auth ) auprès de votre fournisseur de services SMS.
 
+> **Sécurité** : n'inscrivez pas le Service ID ni le Secret Token dans le code d'une application distribuée. Ils s'extraient de l'exécutable et donnent accès à tout le compte. Appelez Nimba SMS depuis votre propre serveur, ou gardez ces identifiants dans une configuration protégée, sur un poste que vous contrôlez.
+
 # Classe SMS pour Windev
 
 Cette classe permet d'envoyer des SMS depuis une application Windev. Elle simplifie l'intégration avec un service SMS et fournit des méthodes pour l'envoi et la gestion des messages. Grace A NIMBA SMS
